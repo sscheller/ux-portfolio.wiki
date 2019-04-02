@@ -1,4 +1,4 @@
-# 330 Word Bio
+https://github.com/sscheller/ux-portfolio/blob/master/Photo%20on%204-2-19%20at%2011.21%20AM%20%232.jpg?raw=true# 330 Word Bio
 
 # 150 Word Bio
 
