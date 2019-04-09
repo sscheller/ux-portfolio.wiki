@@ -26,3 +26,6 @@ What is this? Why does it exist? Goals? Who are you? Bio content?
 *Pub Redesign
 *Carnival Poster
 *Gemstone Bakery
+*Schwartz Silver
+*Pashley
+* 
