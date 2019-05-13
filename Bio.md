@@ -9,4 +9,8 @@ I am a Graphic Design student at EWU; I am hard working, creative, and friendly.
  I am a Graphic Design student at EWU. I love a good challenge and have a careful thinking and organized mindset. I value people or companies who are transparent to there customers and want to help other people do their best in life. I want to become a representative of others thoughts and imagination. I would also like to design something that is a reflection of themselves and who they want to grow and become.
 
 # Elevator Pitch
- I want to become a representative of others  imagination and design something that is a reflection of  who they want to grow and become.
+Empower your imagination!
+Let me draw your story!
+I love to bring others dreams (ideas)to life through ink, painting, watercolor, 
+experience branding logo/design/poster
+
