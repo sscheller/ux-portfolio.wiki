@@ -3,7 +3,7 @@
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/54515890_1450049618464165_349533672728166400_n.jpg)
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/9biGfXi0_400x400.jpeg)
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/screencapture-projects-invisionapp-d-main-2019-03-24-22_59_17.png)
-
+![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/189490514.png?raw=true)
 # About the Project
 
 Autumn and Amy, the head of the non-profit startup organization called Inland northwest connection,  came my class for help to re-design a website. They are undergoing a change of identity to start fresh and find ways to connect the community to nature. Their request was to create a website that not only is easily navigatable but also can help them raise a donation for their blue sky dream of a  future public nature center. Two pain points that I think it’s important to focus on is their lack of presence in social media and needing a better way to get volunteers to help out.
