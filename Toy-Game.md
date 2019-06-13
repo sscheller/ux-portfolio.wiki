@@ -34,6 +34,12 @@ Rules:
 ## MY IKEA Idea
  The idea behind this whole IKEA idea was to make the rules simple but easy to understand.  To help the kids avoid the feeling of confusion I went with a more visual route to help my user understand the instructions of the game faster.   Most of the time instructions are to long or difficult to read so this solution I find works better if I am going to use the onboarding process. 
 
+##Testing
+After I had a prototype ready it was time to have a few usability test participants. In these few examples, I gave them the green light and off they went!
+
+##Results
+After I went to visit the elementary I got to watch them play with a bunch of different games, it was very rewarding to see them interact with my final prototype. I got to sit down and ask questions if he enjoyed the experience and he told me that it was one of the most fun games he sat down with. He said he enjoyed how it let him explore his creativity and allowed him to make whatever he wanted.
+
 
 Sources:
 
