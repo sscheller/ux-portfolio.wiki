@@ -17,8 +17,22 @@ We weren’t able to take pictures of the lobby for security reasons but we did 
 
 Our solution features dynamic printed design materials placed strategically around the Social Security Office. We selected colors, fonts, and imagery based off of a strategic, group led effort. A design by Sonja Scheller was selected democratically to base our group’s visual elements on
 
+
 # Invision Board
 
 If you’d like to look at the process of our wayfinding project. Check out the link!
 
 https://projects.invisionapp.com/boards/UH3UG0WMT46/
+
+# Deliverables
+
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/map.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/download.jpeg?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Social%20Security%20Poster.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.57.54%20AM.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.57.40%20AM.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.57.28%20AM.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.57.14%20AM.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.57.00%20AM.png?raw=true)
+![](https://github.com/sscheller/ux-portfolio/blob/master/Social%20Security%20Poster/Screen%20Shot%202019-06-13%20at%201.54.12%20AM.png?raw=true)
+
