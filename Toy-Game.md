@@ -4,23 +4,22 @@ Interviews
 Testing / Research
 
 
-# About the Project
+###  About the Project
 
 ## WHO/WHERE/WHAT/WHY/WHEN
-### My goal with this project was to create a game for kids around the ages of six to ten years old. The location that it was to be tested on was at Windsor Elementary. The reason behind this user experience is to be able to make a physically interactive/entertaining game to be brought on a road trip or a vacation with no internet. The requirements were to have it fit into a small chip can that was given to us and have it not have the same smell once it was finished. 
+ My goal with this project was to create a game for kids around the ages of six to ten years old. The location that it was to be tested on was at Windsor Elementary. The reason behind this user experience is to be able to make a physically interactive/entertaining game to be brought on a road trip or a vacation with no internet. The requirements were to have it fit into a small chip can that was given to us and have it not have the same smell once it was finished. 
 
 ## Research
-### My goal here was to come up with a game that not only was fun but also engaging. I decided the best way to start my process of elimination was to card-sort and write all the different types of game variations out.
+ My goal here was to come up with a game that not only was fun but also engaging. I decided the best way to start my process of elimination was to card-sort and write all the different types of game variations out.
 I had to figure out what would benefit the kids the most, a source I looked into said that “Almost all our picks integrate skills like strategic thinking, visual dexterity, mathematics and matching, and most important of all – they are all engaging and fun.”
 
 ## Why My solution Works
-### My idea sprouted into this game called Tumbling Tower. The basis of this game and my idea is to include kids of different ages and different mental or learning levels. One way this game could help them grow in learning is improving hand-eye coordination. Another idea I considered is it can encourage creative thinking by helping them to want to build with the materials they are given. A few other ways this game could help a kid develop is having it be mind engaging, helping non-verbal kids to reach out a bit more. It can help with developing strategical thinking and also give them a sense of determination.
+ My idea sprouted into this game called Tumbling Tower. The basis of this game and my idea is to include kids of different ages and different mental or learning levels. One way this game could help them grow in learning is improving hand-eye coordination. Another idea I considered is it can encourage creative thinking by helping them to want to build with the materials they are given. A few other ways this game could help a kid develop is having it be mind engaging, helping non-verbal kids to reach out a bit more. It can help with developing strategical thinking and also give them a sense of determination.
 
 ## How it Works
-### Materials  Given: Pennies and Popscicle Sticks
-
-Time Limit: 4 min MAX
-Players: 2-4 
+* Materials  Given: Pennies and Popscicle Sticks
+* Time Limit: 4 min MAX
+* Players: 2-4 
 Rules: 
 * The tower to fall down first loses.
 * The tower last standing wins
@@ -30,10 +29,10 @@ Rules:
 
 * NO CHEATING  (EXAMPLES: No Blowing On, No Pushing Each other, No hitting each other or their towers, no knocking the towers down in any shape or form, no hoarding all the pennies, stealing them from each others tower.)
 
-### Implementing the rules was the hardest one to get across so I came up for a  solution to make it clearer to younger ones. 
+ Implementing the rules was the hardest one to get across so I came up for a  solution to make it clearer to younger ones. 
 
 ## MY IKEA Idea
-### The idea behind this whole IKEA idea was to make the rules simple but easy to understand.  To help the kids avoid the feeling of confusion I went with a more visual route to help my user understand the instructions of the game faster.   Most of the time instructions are to long or difficult to read so this solution I find works better if I am going to use the onboarding process. 
+ The idea behind this whole IKEA idea was to make the rules simple but easy to understand.  To help the kids avoid the feeling of confusion I went with a more visual route to help my user understand the instructions of the game faster.   Most of the time instructions are to long or difficult to read so this solution I find works better if I am going to use the onboarding process. 
 
 
 Sources:
