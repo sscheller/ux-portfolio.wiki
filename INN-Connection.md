@@ -3,7 +3,13 @@
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/54515890_1450049618464165_349533672728166400_n.jpg)
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/9biGfXi0_400x400.jpeg)
 ~![](https://github.com/sscheller/ux-portfolio/blob/master/INNCONECTION/screencapture-projects-invisionapp-d-main-2019-03-24-22_59_17.png)
-# CASE STUDY
+
+## About
+ Autumn and Amy, the head of the non-profit startup organization called Inland northwest connection,  came my class for help to re-design a website. They are undergoing a change of identity to start fresh and find ways to connect the community to nature. Their request was to create a website that not only is easily navigatable but also can help them raise a donation for their blue sky dream of a  future public nature center. Two pain points that I think it’s important to focus on is their lack of presence in social media and needing a better way to get volunteers to help out.
+
+
+
+##  CASE STUDY
 At the top, I want to make it interactive with pictures being able to pop up when you hit a button so you can track with the donations where the building is at completion-wise. My thought for this was to include a picture on the left and the text on the side to accompany the friendly picture. And underneath the text, I will put an image to kind of keep the eyes going and put the text on the left. After thinking about this more I want to try and make the words transparent in the background a bit more instead of maybe a whole section about their values. I will take the most important keywords and highlight those more to go with the friendly theme of the nature center.
 I felt it would be good to include 1-3 upcoming events so they can gain more attraction and gain more attention and even gain interest in future helpers. And on the side of the upcoming events, I thought maybe I can include a picture of the last event to show how much fun they are. Write out all the social media buttons so people know how to share or tag them, being able to share on the web is a quick and important way to get information out. Write out an email and phone number and any other general important information.
 
